@@ -5,7 +5,7 @@ import os
 class Modul:
     def __init__(self, nomi, darslar):
         self.nomi = nomi
-        self.darslar = darslar  # Masalan: ["1-dars", "2-dars"]
+        self.darslar = darslar  
 
 
 class Kurs:
